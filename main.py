@@ -39,8 +39,6 @@ class InternetSpeedTwitterBot:
         self.wait.until(ec.presence_of_element_located((By.CSS_SELECTOR, "span.result-data-large.number.result-data-value.download-speed")))
         download_speed = self.driver.find_element(By.CSS_SELECTOR, value="span.result-data-large.number.result-data-value.download-speed").text
         upload_speed = self.driver.find_element(By.CSS_SELECTOR, value="span.result-data-large.number.result-data-value.upload-speed").text
-        print(download_speed)
-        print(upload_speed)
         return download_speed, upload_speed
         
     
